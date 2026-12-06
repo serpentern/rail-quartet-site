@@ -3,90 +3,188 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f9f8ef">
-  <title>レールカルテット｜街が育つ鉄道パズル</title>
-  <meta name="description" content="4つのマークの駅を結んで、日本の11地方に自分の鉄道網を育てよう。iPhone・iPad向け鉄道パズル「レールカルテット」のゲーム画面、プレイ映像、遊び方をご紹介。">
-  <meta property="og:title" content="レールカルテット｜街が育つ鉄道パズル">
-  <meta property="og:description" content="指で駅を結んだら、運転席に乗って自分の街へ。実際のプレイ映像とスクリーンショットで紹介します。">
+  <meta name="theme-color" content="#103f38">
+  <title>レールカルテット｜ひと駅から、日本をつなぐ鉄道パズル</title>
+  <meta name="description" content="指で駅を結んで乗客を届け、育てた街を運転席から眺めよう。11地方のご当地交通と、4つの名所を空路で結ぶ全国モードを、実際のゲーム画面で紹介します。">
+  <link rel="canonical" href="https://serpentern.github.io/rail-quartet-site/">
+  <meta property="og:title" content="レールカルテット｜ひと駅から、日本をつなぐ。">
+  <meta property="og:description" content="駅を結ぶ鉄道パズルが、列島をつなぐ空の旅へ。街の運転席、11地方のご当地交通、全国モードをのぞいてみよう。">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ja_JP">
-  <meta property="og:image" content="https://serpentern.github.io/rail-quartet-site/media/city-1500.webp">
+  <meta property="og:url" content="https://serpentern.github.io/rail-quartet-site/">
+  <meta property="og:image" content="https://serpentern.github.io/rail-quartet-site/media/rail-quartet-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="関東の駅のホームに乗客が並び、隣の線路を列車が走るゲーム画面">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="icon.png">
   <link rel="stylesheet" href="home.css">
+  <script src="regions.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">本文へ移動</a>
   <header class="mast">
     <div class="wrap mast-inner">
-      <a class="brand" href="./" aria-label="レールカルテット ホーム"><img src="icon.png" alt="" width="40" height="40"><span>レールカルテット</span></a>
-      <nav aria-label="メインメニュー"><a href="#film">映像</a><a href="#play">遊び方</a><a href="#support">サポート</a></nav>
+      <a class="brand" href="./"><img src="icon.png" width="40" height="40" alt=""><span>レールカルテット</span></a>
+      <nav aria-label="メインメニュー">
+        <a href="#play">遊び方</a><a href="#regions">ご当地図鑑</a><a href="#national">全国モード</a><a href="#support">サポート</a>
+      </nav>
     </div>
   </header>
   <main id="main">
-    <section class="wrap hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="category"><span class="tracks" aria-hidden="true"></span>iPhone・iPad 向け鉄道パズル</p>
-        <h1 id="hero-title">線路をひく。<br><em>街が育つ。</em></h1>
-        <p class="lede">ハートの住宅地から、スペードのオフィス街へ。<br class="wide">指で駅をつなぐと列車が走り、<br class="wide">人が集まる駅前に建物が増えていきます。</p>
-        <a class="button" href="#film"><span aria-hidden="true">▶</span> プレイ映像を見る</a>
-        <p class="availability">日本向け無料アプリ <span aria-hidden="true">／</span> 配信準備中</p>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="platform">iPhone・iPad 向け鉄道パズル</p>
+          <h1 id="hero-title">ひと駅から、<br>日本をつなぐ。</h1>
+          <p class="lead">指で駅を結ぶと、列車が走り出す。乗客を届けて育てた街を、運転席から眺めよう。</p>
+          <a class="film-button" href="#film"><span aria-hidden="true">▶</span> プレイ映像を見る</a>
+          <p class="availability">日本向け・無料／配信準備中</p>
+        </div>
+        <figure class="scene">
+          <div class="scene-views">
+            <a class="scene-image cab-scene" href="media/kanto-platform-full.webp" aria-label="関東の運転席のゲーム画面を拡大">
+              <img src="media/kanto-platform-1320.webp" srcset="media/kanto-platform-720.webp 720w, media/kanto-platform-1320.webp 1320w" sizes="(max-width: 800px) 92vw, (max-width: 1450px) 53vw, 720px" width="1320" height="880" fetchpriority="high" alt="関東の運転席から見た駅。右のホームには色とりどりの服の乗客が並び、左には赤い帯の列車が見える">
+            </a>
+            <a class="scene-image map-scene" href="media/kanto-tracks-full.webp" aria-label="関東の路線図のゲーム画面を拡大">
+              <img src="media/kanto-tracks-1320.webp" srcset="media/kanto-tracks-720.webp 720w, media/kanto-tracks-1320.webp 1320w" sizes="(max-width: 800px) 92vw, (max-width: 1450px) 53vw, 720px" width="1320" height="880" loading="lazy" alt="同じ関東の街を上空から見た路線図。川をまたいで複々線が延び、マークの違う駅で交わっている">
+            </a>
+          </div>
+          <figcaption class="scene-caption">
+            <span class="scene-location">関東の街</span>
+            <fieldset class="scene-switch">
+              <legend class="sr-only">同じ街の視点を切り替える</legend>
+              <label><input type="radio" name="viewpoint" id="view-cab" checked><span>運転席</span></label>
+              <label><input type="radio" name="viewpoint" id="view-map"><span>路線図</span></label>
+            </fieldset>
+          </figcaption>
+        </figure>
       </div>
-      <figure class="map-plate">
-        <a class="picture-link" href="media/network.webp" aria-label="関東の路線図のゲーム画面を拡大">
-          <img class="hero-map" src="media/city-1500.webp" srcset="media/city-760.webp 760w, media/city-1500.webp 1500w" sizes="(max-width: 760px) 95vw, (max-width: 1300px) 57vw, 715px" width="1500" height="944" fetchpriority="high" alt="関東の湾岸に広がる市街地。川を渡る六色の路線が記号の駅を結ぶ">
-          <span class="expand" aria-hidden="true">⤢</span>
-        </a>
-        <figcaption><span><i class="map-dot" aria-hidden="true"></i>関東地方<span class="caption-rule" aria-hidden="true"></span>発展した街の路線図</span><span class="en" lang="en">KANTO</span></figcaption>
-      </figure>
     </section>
-    <section class="wrap movie" id="film" aria-labelledby="film-title">
-      <div class="movie-head">
-        <div><p class="kicker"><i aria-hidden="true"></i> プレイ映像</p><h2 id="film-title">この街を、運転席から。</h2></div>
-        <p class="duration">21秒 <span aria-hidden="true">／</span> 音声なし</p>
+
+    <div class="destinations">
+      <div class="wrap legend-row">
+        <p>乗客の行き先は、駅のマーク</p>
+        <ul aria-label="駅のマークと行き先">
+          <li><b class="heart" role="img" aria-label="ハート">♥</b>住宅地</li>
+          <li><b class="spade" role="img" aria-label="スペード">♠</b>オフィス</li>
+          <li><b class="diamond" role="img" aria-label="ダイヤ">♦</b>商業地</li>
+          <li><b class="club" role="img" aria-label="クラブ">♣</b>学校</li>
+        </ul>
       </div>
-      <figure>
-        <video controls playsinline preload="none" poster="media/film.webp" width="1024" height="576" aria-label="関東の街を走るレールカルテットのプレイ映像" aria-describedby="film-caption">
+    </div>
+
+    <section class="wrap play section" id="play" aria-labelledby="play-title">
+      <div class="play-copy">
+        <p class="section-label">遊び方</p>
+        <h2 id="play-title">次は、どの駅を<br>つなごう？</h2>
+        <ol class="stops">
+          <li><h3>指で線路をひく</h3><p>駅から駅へドラッグして開通。列車は自動で走り、乗客は乗り換えながら自分と同じマークの駅を目指します。</p></li>
+          <li><h3>混んだホームに、もう一両</h3><p>運賃で車両をつなぎ足すか、列車を増やすか。人を届けるほど、駅前にも建物が増えていきます。</p></li>
+          <li><h3>自分の路線に乗ってみる</h3><p>路線を全線複線にしたら、列車を選んで運転席へ。すれ違う列車も、窓の先の街も、自分で育てた風景です。</p></li>
+        </ol>
+      </div>
+      <figure class="film" id="film">
+        <video controls playsinline preload="none" poster="media/film.webp" width="1024" height="576" aria-label="上空の路線図から、関東の街を走る列車の運転席へ" aria-describedby="film-caption">
           <source src="media/rail-quartet.mp4" type="video/mp4">
           <a href="media/rail-quartet.mp4">プレイ映像を開く（MP4）</a>
         </video>
-        <figcaption id="film-caption">上空から路線を見渡したあと、列車の運転席へ。ビルの間を抜け、隣の線路を走る列車とすれ違います。</figcaption>
+        <figcaption id="film-caption"><span>関東の街を運転席から</span><small>プレイ映像 · 21秒 · 音声なし</small></figcaption>
       </figure>
     </section>
-    <section class="wrap section" id="play" aria-labelledby="play-title">
-      <p class="kicker"><i aria-hidden="true"></i> 遊び方</p>
-      <h2 id="play-title">次の一手は、駅で決まる。</h2>
-      <div class="gallery">
-        <figure>
-          <a class="picture-link" href="media/first-lines.webp" aria-label="駅をつないだゲーム画面を拡大"><img src="media/first-lines-detail.webp" loading="lazy" width="618" height="440" alt="中央の乗換駅から住宅地やオフィス街へ延びる色分けされた線路"><span class="expand" aria-hidden="true">⤢</span></a>
-          <figcaption><h3>駅と駅を、指でつなぐ。</h3><p>乗客が目指すのは、自分と同じマークの駅。路線を交わらせると、乗客は途中の駅で乗り換えます。</p></figcaption>
-        </figure>
-        <figure>
-          <a class="picture-link" href="media/upgrades.webp" aria-label="路線の増強画面を拡大"><img src="media/upgrades-detail.webp" loading="lazy" width="592" height="333" alt="赤い路線の設備画面。増発、増結、複線化の費用を比べられる"><span class="expand" aria-hidden="true">⤢</span></a>
-          <figcaption><h3>混んできたら、どうする？</h3><p>列車を増やすか、一度に乗れる人数を増やすか。ホームに並ぶマークを見ながら、運賃の使い道を選びます。</p></figcaption>
-        </figure>
-        <figure>
-          <a class="picture-link" href="media/cab.webp" aria-label="運転席から見たゲーム画面を拡大"><img src="media/cab-detail.webp" loading="lazy" width="660" height="371" alt="運転席から見たレールと駅。隣の線路にも列車が走る"><span class="expand" aria-hidden="true">⤢</span></a>
-          <figcaption><h3>自分の路線に、乗ってみる。</h3><p>複線化したら、列車を選んで運転席へ。さっき地図でつないだ駅が、今度は線路の先に見えてきます。</p></figcaption>
-        </figure>
+
+    <section class="atlas section" id="regions" aria-labelledby="regions-title">
+      <div class="wrap">
+        <div class="atlas-head">
+          <div><p class="section-label">ご当地交通図鑑</p><h2 id="regions-title">11地方、<br class="phone-break">それぞれの運び方。</h2></div>
+          <p>あなたの地方では、何が走る？<br>地方を選んで、その土地ならではの交通や楽しみ方をのぞいてみよう。</p>
+        </div>
+        <div class="atlas-body" data-atlas>
+          <nav class="places" aria-label="図鑑の地方">
+            <a href="#area-hokkaido">北海道</a><a href="#area-tohoku">東北</a><a href="#area-kanto">関東</a><a href="#area-koshinetsu">甲信越</a><a href="#area-hokuriku">北陸</a><a href="#area-tokai">東海</a><a href="#area-kansai">関西</a><a href="#area-chugoku">中国</a><a href="#area-shikoku">四国</a><a href="#area-kyushu">九州</a><a href="#area-okinawa">沖縄</a>
+          </nav>
+          <div class="services">
+            <article class="service" id="area-hokkaido" aria-labelledby="title-hokkaido">
+              <div class="model-stage"><img src="media/regions/hokkaido.webp" width="292" height="184" loading="lazy" alt="緑の帯をまとった白い連絡バス"></div>
+              <div class="service-copy"><p class="service-region">北海道</p><h3 id="title-hokkaido">駅前連絡バス</h3><p>線路から少し離れた駅に、3席の小さなバスを。川の同じ岸にある駅の間を往復します。最大4台をどこに回すかで、鉄道への乗り継ぎが変わります。</p></div>
+            </article>
+            <article class="service" id="area-tohoku" aria-labelledby="title-tohoku">
+              <div class="model-stage"><img src="media/regions/tohoku.webp" width="292" height="184" loading="lazy" alt="紅色の屋根と流線形の先頭部を持つミニ新幹線"></div>
+              <div class="service-copy"><p class="service-region">東北</p><h3 id="title-tohoku">ミニ新幹線</h3><p>ひとつの路線に3本目のレールを敷くと、普通列車と紅色のミニ新幹線が同じ路線を走れます。次の増車でどちらを迎えるかは、ホームの混み具合と相談です。</p></div>
+            </article>
+            <article class="service" id="area-kanto" aria-labelledby="title-kanto">
+              <div class="model-stage"><img src="media/regions/kanto.webp" width="292" height="184" loading="lazy" alt="青緑の車体の地下鉄"></div>
+              <div class="service-copy"><p class="service-region">関東</p><h3 id="title-kanto">首都の地下鉄</h3><p>地上の路線が混んできたら、街の下にもうひとつの道を。2本の地下鉄がひとつの終点を共有すれば、直通運転を始められます。</p></div>
+            </article>
+            <article class="service" id="area-koshinetsu" aria-labelledby="title-koshinetsu">
+              <div class="model-stage"><img src="media/regions/koshinetsu.webp" width="292" height="184" loading="lazy" alt="赤い搬器がロープから下がるロープウェー"></div>
+              <div class="service-copy"><p class="service-region">甲信越</p><h3 id="title-koshinetsu">湯沢のロープウェー</h3><p>2駅のあいだにロープを渡し、ゴンドラで乗客を運びます。鉄道の乗換駅に結べば、一度に16人を空からホームへ送り込めます。</p></div>
+            </article>
+            <article class="service" id="area-hokuriku" aria-labelledby="title-hokuriku">
+              <div class="model-stage"><img src="media/regions/hokuriku.webp" width="292" height="184" loading="lazy" alt="緑と白の低床トラム"></div>
+              <div class="service-copy"><p class="service-region">北陸</p><h3 id="title-hokuriku">まちなか環状トラム</h3><p>3つの駅を選ぶと、トラムがその順にぐるりと一周。走る向きはひとつなので、乗換駅を何番目に置くかが腕の見せどころです。</p></div>
+            </article>
+            <article class="service" id="area-tokai" aria-labelledby="title-tokai">
+              <div class="model-stage"><img src="media/regions/tokai.webp" width="292" height="184" loading="lazy" alt="青い帯が入った白い新幹線の先頭車"></div>
+              <div class="service-copy"><p class="service-region">東海</p><h3 id="title-tokai">東海新幹線</h3><p>離れた拠点を専用の高架線で結ぶ、青い帯の新幹線。在来線で人を集め、停車駅を絞った高速列車に乗り継いでもらいましょう。</p></div>
+            </article>
+            <article class="service" id="area-kansai" aria-labelledby="title-kansai">
+              <div class="model-stage"><img src="media/regions/kansai.webp" width="292" height="184" loading="lazy" alt="えんじ色とクリーム色の私鉄車両"></div>
+              <div class="service-copy"><p class="service-region">関西</p><h3 id="title-kansai">関西私鉄の高速運転</h3><p>よく混む路線を選んで車両を改造すると、その路線の全編成が速くなります。駅と駅が遠い区間で、次の列車を待つ時間を縮めましょう。</p></div>
+            </article>
+            <article class="service" id="area-chugoku" aria-labelledby="title-chugoku">
+              <div class="model-stage"><img src="media/regions/chugoku.webp" width="292" height="184" loading="lazy" alt="白い船室に青緑のラインが入った連絡船"></div>
+              <div class="service-copy"><p class="service-region">中国</p><h3 id="title-chugoku">瀬戸内連絡船</h3><p>港のある駅を選んで、川港から瀬戸内の島へ。鉄道で海を渡れないときも、船着場で乗り換えれば旅を続けられます。</p></div>
+            </article>
+            <article class="service" id="area-shikoku" aria-labelledby="title-shikoku">
+              <div class="model-stage"><img src="media/regions/shikoku.webp" width="292" height="184" loading="lazy" alt="巡礼の受付に使う屋根付きの台"></div>
+              <div class="service-copy"><p class="service-region">四国</p><h3 id="title-shikoku">四印巡礼</h3><p>ひとつの駅に巡礼の受付を開きます。参加した乗客を4種類のマークの駅へ案内すると結願。ひとつの路線網が、巡礼の道にもなります。</p></div>
+            </article>
+            <article class="service" id="area-kyushu" aria-labelledby="title-kyushu">
+              <div class="model-stage"><img src="media/regions/kyushu.webp" width="292" height="184" loading="lazy" alt="金色の帯を巻いた深緑の観光列車"></div>
+              <div class="service-copy"><p class="service-region">九州</p><h3 id="title-kyushu">豪華観光列車</h3><p>深緑の展望車で、予約したお客さんを観光駅へ。席数が限られるぶん運賃は高く、いつもの通勤路線にも特別な一本が加わります。</p></div>
+            </article>
+            <article class="service" id="area-okinawa" aria-labelledby="title-okinawa">
+              <div class="model-stage"><img src="media/regions/okinawa.webp" width="292" height="184" loading="lazy" alt="赤い帯が入った銀色のモノレール"></div>
+              <div class="service-copy"><p class="service-region">沖縄</p><h3 id="title-okinawa">島のモノレール</h3><p>街の上に桁を渡し、6席の車両で駅をつなぎます。鉄道とは別に2路線まで持てるので、両端から延ばして島の乗り換えを整えましょう。</p></div>
+            </article>
+          </div>
+        </div>
       </div>
     </section>
-    <section class="regions" aria-labelledby="region-title">
-      <div class="wrap region-layout">
-        <div><p class="kicker"><i aria-hidden="true"></i> ご当地の交通</p><h2 id="region-title">11の地方、<br>違う走り方。</h2><p class="region-intro">地形が変われば、駅の結び方も変わります。その土地ならではの乗り物を、いつもの鉄道網に加えてみましょう。</p></div>
-        <article class="vehicle"><div class="model"><img src="media/hokkaido.webp" width="242" height="164" loading="lazy" alt="白い車体に緑の帯が入った連絡バス"></div><p>北海道</p><h3>駅前連絡バス</h3><p>同じ岸にある駅どうしを小さなバスで往復。最大4台をどこに回すかはあなた次第。</p></article>
-        <article class="vehicle"><div class="model"><img src="media/okinawa.webp" width="160" height="103" loading="lazy" alt="赤い帯を巻いた銀色のモノレール車両"></div><p>沖縄</p><h3>島のモノレール</h3><p>街の上を走る6席のモノレール。鉄道とは別に2路線までつくれます。</p></article>
+
+    <section class="national section" id="national" aria-labelledby="national-title">
+      <div class="wrap national-inner">
+        <figure class="japan-map">
+          <a href="media/japan-air-routes.webp" aria-label="全国の航空網のゲーム画面を拡大"><img src="media/japan-air-routes.webp" width="1200" height="1600" loading="lazy" alt="日本列島の地図に地方の駅と空港が並び、各地の空港を航空路がつないでいる"></a>
+          <figcaption>全国モードの航空網</figcaption>
+        </figure>
+        <div class="national-copy">
+          <p class="section-label">全国モード</p>
+          <h2 id="national-title">海の向こうへは、<br>飛行機で。</h2>
+          <p>関東から始まり、次に開く地方は遊ぶたびに変わります。鉄道が通う駅に空港をつくったら、地図でふたつの空港を選んで就航です。</p>
+          <div class="landmarks">
+            <p class="marks" aria-hidden="true"><span>★</span><span>☽</span><span>✚</span><span>♪</span></p>
+            <h3>空路で結ぶ、4つの名所</h3>
+            <p>星・月・十字・音符は、それぞれ全国にひとつだけ。名所のある街は最大8駅まで育ち、他地方から名所へ乗客を届けると運賃は3倍。4つの名所を空路で結ぶと、特別祝金を受け取れます。</p>
+          </div>
+          <p class="unlock">11地方すべての標準運行で銀メダル以上を集めると「全国」が開放。すべて金メダルになると、ご当地交通も全国で使える「真全国」が開きます。</p>
+        </div>
       </div>
     </section>
-    <section class="wrap section support" id="support" aria-labelledby="support-title">
-      <div><p class="kicker"><i aria-hidden="true"></i> アプリサポート</p><h2 id="support-title">よくある質問</h2></div>
+
+    <section class="wrap support section" id="support" aria-labelledby="support-title">
+      <div><p class="section-label">アプリサポート</p><h2 id="support-title">よくある質問</h2></div>
       <div class="answers">
-        <details><summary>線路はどうやって引きますか？</summary><p>地図上で出発駅に指を置き、そのまま別の駅まで動かして離します。列車は自動で走り始めます。</p></details>
-        <details><summary>運転席に乗るには？</summary><p>「増強」で路線を複線化し、走っている列車を選んで「運転席へ」を押してください。左上のミニマップから地図に戻れます。</p></details>
-        <details><summary>前回の続きから遊べますか？</summary><p>運行は端末に自動保存されます。タイトル画面の「続きから」を選んでください。アプリを削除すると、端末内の保存データも消去されます。</p></details>
-        <details><summary>開発者に問い合わせたい</summary><p>メールに「レールカルテット」、お使いの機種、状況がわかる画面や操作を書いてお送りください。<br><a href="mailto:serpenternapp@gmail.com">serpenternapp@gmail.com</a></p></details>
+        <details><summary>最初の線路はどうやってひきますか？</summary><p>「最初の路線を計画」で出発駅と接続先を選び、費用を確認して開通します。地図の駅から別の駅まで指を動かしてつなぐこともできます。</p></details>
+        <details><summary>運転席に乗るには？</summary><p>「増強」で乗りたい路線を全線複線にし、走っている列車を選んで「運転席へ」を押します。地図に戻るときは左上のミニマップをタップしてください。</p></details>
+        <details><summary>時間を気にせず遊べますか？</summary><p>「のんびり運行」は時間制限もゲームオーバーもありません。短い時間で記録に挑みたいときは、3分間の「ひと駅の時間」を選べます。</p></details>
+        <details><summary>前回の続きから遊べますか？</summary><p>運行は端末に自動保存されます。タイトル画面の「続きから」で再開してください。アプリを削除すると、端末内の保存データも消去されます。</p></details>
+        <details><summary>オフラインで遊べますか？</summary><p>ゲームはオフラインで遊べます。広告やアプリ内課金はありません。Game Centerのランキングへの参加は任意です。</p></details>
+        <details><summary>開発者に問い合わせたい</summary><p>「レールカルテット」、お使いの機種、気になった画面や操作を添えてメールでお送りください。<br><a href="mailto:serpenternapp@gmail.com">serpenternapp@gmail.com</a></p></details>
       </div>
     </section>
   </main>
-  <footer><div class="wrap foot"><span>レールカルテット</span><a href="privacy.html">プライバシーポリシー</a></div></footer>
+  <footer><div class="wrap foot"><span class="foot-brand"><img src="icon.png" alt="" width="28" height="28">レールカルテット</span><a href="privacy.html">プライバシーポリシー</a></div></footer>
 </body>
 </html>
