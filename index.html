@@ -12,14 +12,15 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:url" content="https://serpentern.github.io/rail-quartet-site/">
-  <meta property="og:image" content="https://serpentern.github.io/rail-quartet-site/media/rail-quartet-cover.jpg">
+  <meta property="og:image" content="https://serpentern.github.io/rail-quartet-site/media/rail-quartet-cover.jpg?v=fb5f75a1a2">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="関東の駅のホームに乗客が並び、隣の線路を列車が走るゲーム画面">
+  <meta property="og:image:alt" content="高架と地上の路線が交差する関東の街。運転席の前を赤い列車が通り過ぎる">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="icon.png">
-  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="home.css?v=23cae27e46">
   <script src="regions.js" defer></script>
+  <script src="scenes.js?v=f98cb195f5" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">本文へ移動</a>
@@ -38,23 +39,30 @@
           <p class="platform">iPhone・iPad 向け鉄道パズル</p>
           <h1 id="hero-title">ひと駅から、<br>日本をつなぐ。</h1>
           <p class="lead">指で駅を結ぶと、列車が走り出す。乗客を届けて育てた街を、運転席から眺めよう。</p>
-          <a class="film-button" href="#film"><span aria-hidden="true">▶</span> プレイ映像を見る</a>
+          <a class="film-button" href="#film"><span aria-hidden="true">▶</span> 30秒のプレイ映像を見る</a>
           <p class="availability">日本向け・無料／配信準備中</p>
         </div>
         <figure class="scene">
           <div class="scene-views">
-            <a class="scene-image cab-scene" href="media/kanto-platform-full.webp" aria-label="関東の運転席のゲーム画面を拡大">
-              <img src="media/kanto-platform-1320.webp" srcset="media/kanto-platform-720.webp 720w, media/kanto-platform-1320.webp 1320w" sizes="(max-width: 800px) 92vw, (max-width: 1450px) 53vw, 720px" width="1320" height="880" fetchpriority="high" alt="関東の運転席から見た駅。右のホームには色とりどりの服の乗客が並び、左には赤い帯の列車が見える">
+            <div class="street-scene">
+              <video muted playsinline loop preload="none" poster="media/market.webp?v=9d9b25e5fb" width="1280" height="720" aria-label="東海の駅前。ホームに集まる乗客と、川沿いの複線ですれ違う列車。音声なし">
+                <source src="media/market.mp4?v=64d89aaa58" type="video/mp4">
+              </video>
+              <button type="button" class="motion" hidden aria-label="街角を再生"><span aria-hidden="true">▶</span></button>
+            </div>
+            <a class="scene-image cab-scene" href="media/kanto-platform-full.webp?v=9336b1f095" aria-label="関東の運転席のゲーム画面を拡大">
+              <img src="media/kanto-platform-1320.webp?v=70404ac9e0" srcset="media/kanto-platform-720.webp?v=d42883fd77 720w, media/kanto-platform-1320.webp?v=70404ac9e0 1320w" sizes="(max-width: 800px) 92vw, (max-width: 1450px) 53vw, 720px" width="1320" height="880" loading="lazy" alt="関東の運転席から、カーブを曲がる赤い列車と奥の高架を見上げたところ">
             </a>
-            <a class="scene-image map-scene" href="media/kanto-tracks-full.webp" aria-label="関東の路線図のゲーム画面を拡大">
-              <img src="media/kanto-tracks-1320.webp" srcset="media/kanto-tracks-720.webp 720w, media/kanto-tracks-1320.webp 1320w" sizes="(max-width: 800px) 92vw, (max-width: 1450px) 53vw, 720px" width="1320" height="880" loading="lazy" alt="同じ関東の街を上空から見た路線図。川をまたいで複々線が延び、マークの違う駅で交わっている">
+            <a class="scene-image map-scene" href="media/kanto-tracks-full.webp?v=aedf8625dc" aria-label="関東の路線図のゲーム画面を拡大">
+              <img src="media/kanto-tracks-1320.webp?v=e44b6f85a6" srcset="media/kanto-tracks-720.webp?v=d2f4c1b475 720w, media/kanto-tracks-1320.webp?v=e44b6f85a6 1320w" sizes="(max-width: 800px) 92vw, (max-width: 1450px) 53vw, 720px" width="1320" height="880" loading="lazy" alt="同じ関東の街の路線図。スペードの駅に集まる赤と緑の路線と、駅ごとに並ぶ乗客のマーク">
             </a>
           </div>
           <figcaption class="scene-caption">
-            <span class="scene-location">関東の街</span>
+            <span class="scene-location"><span class="street-name">東海</span><span class="kanto-name">関東</span></span>
             <fieldset class="scene-switch">
-              <legend class="sr-only">同じ街の視点を切り替える</legend>
-              <label><input type="radio" name="viewpoint" id="view-cab" checked><span>運転席</span></label>
+              <legend class="sr-only">ゲームの風景を切り替える</legend>
+              <label><input type="radio" name="viewpoint" id="view-street" checked><span>街角</span></label>
+              <label><input type="radio" name="viewpoint" id="view-cab"><span>運転席</span></label>
               <label><input type="radio" name="viewpoint" id="view-map"><span>路線図</span></label>
             </fieldset>
           </figcaption>
@@ -85,14 +93,21 @@
         </ol>
       </div>
       <figure class="film" id="film">
-        <video controls playsinline preload="none" poster="media/film.webp?v=11fe39ee" width="1280" height="720" aria-label="レールカルテットのプレイ映像" aria-describedby="film-caption">
-          <source src="media/rail-quartet.mp4?v=141ba26a" type="video/mp4">
-          <a href="media/rail-quartet.mp4?v=141ba26a">プレイ映像を開く（MP4）</a>
+        <video controls playsinline preload="none" poster="media/film.webp?v=829da8cedc" width="1280" height="720" aria-label="レールカルテットのプレイ映像" aria-describedby="film-caption">
+          <source src="media/rail-quartet.mp4?v=72c636fc2e" type="video/mp4">
+          <a href="media/rail-quartet.mp4?v=72c636fc2e">プレイ映像を開く（MP4）</a>
         </video>
         <figcaption id="film-caption">
-          <span>関東と北陸の運転席から、全国の空へ</span><small>プレイ映像 · 30秒 · 音声なし</small>
-          <span class="sr-only">二つの駅を指で結ぶと線路ができ、列車が走り出します。関東と北陸の運転席から街を眺めたあと、全国モードの航空路線図が映り、飛行機が空港へ近づきます。</span>
+          <span>最初のひと駅から、運転席まで</span><small>30秒 · 音楽・効果音あり</small>
+          <span class="sr-only">ハートとスペードの駅を結ぶと、赤い列車が走り出します。東海のホームに乗客が集まり、関東の駅前では階段を人々が行き交います。川沿いですれ違う列車と、何色もの路線が集まる乗換駅。最後は運転席から、カーブの先に現れる赤い列車を見送ります。</span>
         </figcaption>
+        <div class="chapters" role="group" aria-label="場面を選んで再生" hidden>
+          <button type="button" data-time="0"><span>0:00</span>開通</button>
+          <button type="button" data-time="6"><span>0:06</span>到着</button>
+          <button type="button" data-time="10"><span>0:10</span>街角</button>
+          <button type="button" data-time="16"><span>0:16</span>路線網</button>
+          <button type="button" data-time="22"><span>0:22</span>運転席</button>
+        </div>
       </figure>
     </section>
 
